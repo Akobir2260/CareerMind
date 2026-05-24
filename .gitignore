@@ -1,0 +1,54 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Environment (HECH QACHON commit qilinmasin) ───────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Build outputs ─────────────────────────────────────────────────────────────
+dist/
+build/
+out/
+.next/
+*.tsbuildinfo
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/tmp/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Prisma generated ─────────────────────────────────────────────────────────
+backend/node_modules/
+
+# ── Docker volumes (local data) ───────────────────────────────────────────────
+postgres_data/
+redis_data/
+
+# ── Certificates / keys ───────────────────────────────────────────────────────
+*.pem
+*.key
+*.cert
+*.p12
+
+# ── Frontend ──────────────────────────────────────────────────────────────────
+frontend/.next/
+frontend/node_modules/
+frontend/.vercel
+
+# ── Test output ───────────────────────────────────────────────────────────────
+coverage/
